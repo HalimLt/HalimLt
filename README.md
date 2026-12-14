@@ -21,14 +21,17 @@
 ### Jeu vidéo
 
 - **[Tower Defense](https://github.com/HalimLt/TowerDefense)** : Unreal Engine 5, C++ et Blueprint. IA des ennemis, système de vagues, tourelles autonomes avec upgrade, architecture data-driven (Data Assets, Data Tables).
-- **[Jeu de pêche](https://github.com/Multislache/FishyCollector)** : Unreal Engine 5. Retargeting d'animations Mixamo (IK Retargeter), interface de boutique en UMG.
-- **[Shoot 'em up, Code Game Jam Montpellier](https://github.com/TanguyComent/CGJ2025)** : Unity, C#. Réalisé à 6 en 36 h.
+- **[Platformer](https://github.com/HalimLt/Platformer)** : Jeu de plateforme en C++ avec Unreal Engine.
+- **[Shooter IA](https://github.com/HalimLt/Shooter-IA)** : Unreal Engine 5, C++. Démonstration d'IA pour jeu de tir.
+- **[Jeu de pêche](https://github.com/Multislache/FishyCollector)** : Jeu de pêche en C++ avec Unreal Engine.
+- **[Shoot 'em up, Code Game Jam Montpellier](https://github.com/TanguyComent/CGJ2025)** : Jeu Shoot 'em up Unity, C#. Réalisé à 6 en 36 h.
 - **[Bibliothèque de recherche adversaire](https://github.com/PrKBouchard/PyAdverseSearch)** : Python. Jeu d'échecs, algorithmes minimax et alpha-bêta.
 
 ### Logiciel et web
 
-- **[Application de démocratie participative](LIEN)** : back-end Java (POO), API REST, interface web HTML/CSS.
-- **[Application Jeux Olympiques](LIEN)** : Java, gestion des rôles (admin/utilisateur), planning des matchs, résultats et tableau des médailles.
+- **[Application Jeux Olympiques](https://github.com/HalimLt/Application_JO2024)** : Java, gestion des rôles (admin/utilisateur), planning des matchs, résultats et tableau des médailles.
+- **[Modifeur Photo](https://github.com/HalimLt/Modifeur_Photo)** : C++. Application de modification et de traitement de photos.
+- **[Site École Fictive](https://github.com/HalimLt/Site_Ecole_Fictive)** : HTML. Création d'un site web pour une école fictive.
 
 ## Me contacter
 
