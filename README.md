@@ -2,7 +2,7 @@
 
 Étudiant en Master 1 Informatique à Lyon, double diplôme avec l'UQAC (développement de jeux vidéo). Je développe aussi bien des jeux (**Unreal Engine 5**, **Unity**) que des applications logicielles et web (**Java**, **React**, **TypeScript**). À terme, je me dirige vers la programmation gameplay et graphique.
 
-📍 Lyon · 🎓 Double diplôme UQAC · 🔎 À la recherche d'un stage de 2 à 4 mois à partir du 30 mars 2027
+📍 Lyon · 🎓 Double diplôme UQAC / Paris-Saclay · 🔎 À la recherche d'un stage de 2 à 4 mois à partir du 30 mars 2027
 
 ## Compétences
 
