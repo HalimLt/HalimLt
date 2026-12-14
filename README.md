@@ -1,9 +1,35 @@
-<meta name="google-site-verification" content="OCe83gaqd1vgkpFxaI8ku5dVbEh2ClH3HYzb_Nt8pW8" />
-<h1 align="center">Hi There 👋, I'm Halim Luquet</h1>
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/halim-luquet" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="halim luquet" height="30" width="40" /></a>
-</p>
+# Salut, moi c'est Halim 👋
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+Étudiant en Master 1 Informatique à Lyon, double diplôme avec l'UQAC (développement de jeux vidéo). Je développe aussi bien des jeux (**Unreal Engine 5**, **Unity**) que des applications logicielles et web (**Java**, **React**, **TypeScript**). À terme, je me dirige vers la programmation gameplay et graphique.
+
+📍 Lyon · 🎓 Double diplôme UQAC · 🔎 À la recherche d'un stage de 2 à 4 mois à partir du 30 mars 2027
+
+## Compétences
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat&logo=unrealengine&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
+
+## Projets
+
+### Jeu vidéo
+
+- **[Tower Defense](LIEN)** : Unreal Engine 5, C++ et Blueprint. IA des ennemis, système de vagues, tourelles autonomes avec upgrade, architecture data-driven (Data Assets, Data Tables).
+- **[Jeu de pêche](LIEN)** : Unreal Engine 5. Retargeting d'animations Mixamo (IK Retargeter), interface de boutique en UMG.
+- **[Shoot 'em up, Code Game Jam Montpellier](LIEN)** : Unity, C#. Réalisé à 6 en 36 h.
+- **[Bibliothèque de recherche adversaire](LIEN)** : Python. Jeu d'échecs, algorithmes minimax et alpha-bêta.
+
+### Logiciel et web
+
+- **[Application de démocratie participative](LIEN)** : back-end Java (POO), API REST, interface web HTML/CSS.
+- **[Application Jeux Olympiques](LIEN)** : Java, gestion des rôles (admin/utilisateur), planning des matchs, résultats et tableau des médailles.
+
+## Me contacter
+
+[LinkedIn](https://linkedin.com/in/halim-luquet) · halim.luquet@univ-lyon2.fr
