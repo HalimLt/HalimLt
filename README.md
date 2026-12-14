@@ -20,10 +20,10 @@
 
 ### Jeu vidéo
 
-- **[Tower Defense](LIEN)** : Unreal Engine 5, C++ et Blueprint. IA des ennemis, système de vagues, tourelles autonomes avec upgrade, architecture data-driven (Data Assets, Data Tables).
-- **[Jeu de pêche](LIEN)** : Unreal Engine 5. Retargeting d'animations Mixamo (IK Retargeter), interface de boutique en UMG.
-- **[Shoot 'em up, Code Game Jam Montpellier](LIEN)** : Unity, C#. Réalisé à 6 en 36 h.
-- **[Bibliothèque de recherche adversaire](LIEN)** : Python. Jeu d'échecs, algorithmes minimax et alpha-bêta.
+- **[Tower Defense](https://github.com/HalimLt/TowerDefense)** : Unreal Engine 5, C++ et Blueprint. IA des ennemis, système de vagues, tourelles autonomes avec upgrade, architecture data-driven (Data Assets, Data Tables).
+- **[Jeu de pêche](https://github.com/Multislache/FishyCollector)** : Unreal Engine 5. Retargeting d'animations Mixamo (IK Retargeter), interface de boutique en UMG.
+- **[Shoot 'em up, Code Game Jam Montpellier](https://github.com/TanguyComent/CGJ2025)** : Unity, C#. Réalisé à 6 en 36 h.
+- **[Bibliothèque de recherche adversaire](https://github.com/PrKBouchard/PyAdverseSearch)** : Python. Jeu d'échecs, algorithmes minimax et alpha-bêta.
 
 ### Logiciel et web
 
